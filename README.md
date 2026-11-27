@@ -11,7 +11,7 @@ The game is a simplified teaching world; its numbers are not results from the pa
 Papers and DAD-MPC: https://github.com/PREDICT-EPFL/dad-mpc
 
 **Privacy.** The site counts visits and countries with Cloudflare Web Analytics, without cookies.
-Your game progress stays on your device.
+Leaderboard nicknames and feedback you send are stored on Cloudflare. Your game progress stays on your device.
 
 © 2026 Jicheng Shi, PREDICT Lab, EPFL. All rights reserved (see LICENSE).
 Font: Barlow Semi Condensed, SIL Open Font License 1.1 (see LICENSE-Barlow.txt).
